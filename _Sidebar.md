@@ -1,0 +1,15 @@
+## Fona + Pi Zero
+
+- [Introduction](Home)
+- [**Part 1**: Equipment](Part-1.-Equipment)
+- [**Part 2**: Connecting the Fona](Part-2.-Connecting-the-Fona)
+    - [Wiring](Part-2.-Wiring)
+    - [Serial](Part-2.-Serial)
+- [**Part 3**: Using the Cellular Connection](Part-3.-Using-the-Cellular-Connection)
+    - [Cellular Setup & Testing](Part-3.-Cellular-Setup-&-Testing)
+- [**Part 4**: Reading from the GPS](Part-4.-Reading-from-the-GPS)
+    - [GPS Usage](Part-4.-GPS-Usage)
+- [**Part 5**: Streaming GPS Data](Part-5.-Streaming-GPS-Data)
+    - [Initial State](Part-5.-Initial-State)
+    - [The Code](Part-5.-The-Code)
+    - [Your Personal Dashboard](Part-5.-Your-Personal-Dashboard)
