@@ -11,6 +11,8 @@ As I mentioned earlier, my Pi Zero has a pin header soldered to it, and the Fona
 
 You'll also want to the connect the cellular antenna now - it is labeled "GSM ANT" on the Fona.
 
+Power on the Pi and the Fona should light up, too, with a solid blue LED and slow blinking red LED.
+
 [<< Part 2: Connecting the Fona](Part-2.-Connecting-the-Fona) - [Part 2: Serial >>](Part-2.-Serial)
 
 
