@@ -4,7 +4,14 @@ The Fona is just a bit tricky to setup with the Pi because it communicates with 
 `nano /boot/cmdline.txt`
 Remove _any_ reference to ttyAMA0 or ttySerial0. Save the file with Ctrl-X and reboot your Pi to apply the change.
 
-To test the serial connection, we are going to install [PPP](https://ppp.samba.org/) and the serial console "screen":
+To test the serial connection, we are going to install [PPP](https://ppp.samba.org/) and the serial console "screen" on the Zero. You need an internet connection for this part (yeah, an internet connection needed to setup an internet connection, I know) so plug in that WiFi dongle.
+
 `sudo apt-get update`
 
 `sudo apt-get install ppp screen`
+
+Now we're going to try out our newly installed screen:
+
+`screen /dev/ttyAMA0 115200`
+
+Don't freak out - you should see a completely blank window with a cursor at the top. Type in the letters "AT", capitalized and everything, and hit enter. You should see an "OK" appear - that's the Fona talking back to you! You've verified that the serial connection is working and can exit with **Ctrl-A** and typing **:quit**.
