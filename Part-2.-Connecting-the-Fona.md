@@ -11,4 +11,4 @@ Getting it wired up and working is pretty much a cinch. I've adapted [Adafruit's
 
 Let's get connected.
 
-[<< Part 1: NodeJS Server](Part-1.-NodeJS-Server) - [Part 1: Install Node >>](Part-1.-Install-Node)
+[<< Part 1: Equipment](Part-1.-Equipment) - [Part 2: Wiring >>](Part-2.-Wiring)
