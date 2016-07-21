@@ -6,4 +6,5 @@ Remove _any_ reference to ttyAMA0 or ttySerial0. Save the file with Ctrl-X and r
 
 To test the serial connection, we are going to install [PPP](https://ppp.samba.org/) and the serial console "screen":
 `sudo apt-get update`
+
 `sudo apt-get install ppp screen`
