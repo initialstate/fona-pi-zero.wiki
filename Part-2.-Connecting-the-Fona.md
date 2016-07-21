@@ -6,3 +6,9 @@ Basically what this means is that you can give pretty much any device that can m
 When I called it a "neat little board" above, I meant little. Here's a picture of it next to the Pi Zero:
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10930201/17033402/97b8c614-4f43-11e6-9a81-c1cbaf31edbd.jpg" width="300"></p>
+
+Getting it wired up and working is pretty much a cinch. I've adapted [Adafruit's instructions on tethering a Raspberry Pi 2 or 3 to the Fona](https://learn.adafruit.com/fona-tethering-to-raspberry-pi-or-beaglebone-black/overview) to work on the Pi Zero.
+
+Let's get connected.
+
+[<< Part 1: NodeJS Server](Part-1.-NodeJS-Server) - [Part 1: Install Node >>](Part-1.-Install-Node)
