@@ -4,4 +4,4 @@ Now that we've got the serial connection up and running, we can start taking adv
 
 You'll also need your card's [Access Point Name](https://en.wikipedia.org/wiki/Access_Point_Name). Your cellular provider should be able to tell you what it is.
 
-[<< Part 2: Serial](Part-2.-Serial) - [Part 3: Cellular Setup & Testing >>](Part-3.-Cellular-Setup-&-Testing)
+[<< Part 2: Serial](Part-2.-Serial) - [Part 3: Cellular Setup >>](Part-3.-Cellular-Setup)
