@@ -1,6 +1,6 @@
-Cool fact: The Fona also has a built-in GPS.
+**Cool fact:** The Fona also has a built-in GPS.
 
-Not-so-cool fact: The Pi can only make one serial connection.
+**Not-so-cool fact:** The Pi can only make one serial connection.
 
 Which leads us to an interesting conundrum - how can you collect GPS data from the Fona and still use the cellular connection to stream that data? 
 
