@@ -1,6 +1,6 @@
 [![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/Install the ISStreamer.png)](https://youtu.be/7tCEkx1xaP8)
 
-We want to stream all of our weather data to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device. Our data needs a destination. We will use Initial State as that destination.
+We want to stream all of our GPS data to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device. Our data needs a destination. We will use Initial State as that destination.
 
 ###Step 1: Register for Initial State Account
 Go to [https://app.initialstate.com/#/register/](https://app.initialstate.com/#/register/) and create a new account.
@@ -66,7 +66,11 @@ On line 15, you will see a line that starts with `streamer = Streamer(bucket_ ..
 Every time you create a data stream, that access key will direct that data stream to your account (so don’t share your key with anyone).
 
 ###Step 5: Run the Example
-Run the test script to make sure we can create a data stream to your Initial State account. Run the following:
+Run the test script to make sure we can create a data stream to your Initial State account. First, make sure that PPPD is turned on:
+
+`sudo pon fona`
+
+Wait for the red LED to start blinking quickly, then run the following:
 
 ```
 $ python is_example.py
@@ -81,6 +85,6 @@ You will want to step through the Waves tutorial to familiarize yourself with ho
 
 ![Example Stream Screenshot](https://github.com/InitialState/beerfridge/wiki/img/example-stream-tiles.png)
 
-You are now ready to start streaming real data from Wunderground and more.
+You are now ready to start streaming real data from your Fona and more!
 
 [<< Part 5: Streaming GPS Data](Part-5.-Streaming-GPS-Data) - [Part 5: The Code >>](Part-5.-The-Code)
