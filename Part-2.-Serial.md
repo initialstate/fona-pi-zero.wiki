@@ -12,6 +12,10 @@ To test the serial connection, we are going to install [PPP](https://ppp.samba.o
 
 Now we're going to try out our newly installed screen:
 
-`screen /dev/ttyAMA0 115200`
+`sudo screen /dev/ttyAMA0 115200`
 
 Don't freak out - you should see a completely blank window with a cursor at the top. Type in the letters "AT", capitalized and everything, and hit enter. You should see an "OK" appear - that's the Fona talking back to you! You've verified that the serial connection is working and can exit with **Ctrl-A** and typing **:quit**.
+
+If this doesn't work for you, make sure that you rebooted the Pi after changing the /boot/cmdline.txt file and check to see if the red LED on the Fona is blinking rapidly. If the red LED is blinking quickly, there might be a wiring issue, so go back and double check.
+
+[<< Part 2: Wiring](Part-2.-Wiring)- [Part 3: Using the Cellular Connection >>](Part-3.-Using-the-Cellular-Connection)
