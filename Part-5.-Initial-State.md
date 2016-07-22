@@ -6,7 +6,7 @@ We want to stream all of our GPS data to a cloud service and have that service t
 Go to [https://app.initialstate.com/#/register/](https://app.initialstate.com/#/register/) and create a new account.
 
 ###Step 2: Install the ISStreamer
-Install the Initial State Python module onto your Raspberry Pi:
+Install the Initial State Python module onto your Raspberry Pi (you'll want a WiFi dongle plugged in for this step):
 
 At a command prompt (don’t forget to SSH into your Pi first), run the following command:
 
@@ -66,7 +66,7 @@ On line 15, you will see a line that starts with `streamer = Streamer(bucket_ ..
 Every time you create a data stream, that access key will direct that data stream to your account (so don’t share your key with anyone).
 
 ###Step 5: Run the Example
-Run the test script to make sure we can create a data stream to your Initial State account. First, make sure that PPPD is turned on:
+Run the test script to make sure we can create a data stream to your Initial State account. First, make sure that PPPD is turned on (and the WiFi dongle is no longer plugged in):
 
 `sudo pon fona`
 
