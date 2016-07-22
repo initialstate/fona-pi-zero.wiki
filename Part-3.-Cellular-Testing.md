@@ -32,4 +32,6 @@ Sometimes I get a permissions error - if you do too, just add **sudo** to the fr
 
 > Note: If you have issues with pinging, [Adafruit has good troubleshooting suggestions](https://learn.adafruit.com/fona-tethering-to-raspberry-pi-or-beaglebone-black/usage).
 
+> Second Note: If you want to start PPPD on boot, you can also find how to do that in [Adafruit's tutorial](https://learn.adafruit.com/fona-tethering-to-raspberry-pi-or-beaglebone-black/usage). It's not necessary for this project, though.
+
 [<< Part 3: Cellular Setup](Part-3.-Cellular-Setup) - [Part 4: Reading from the GPS >>](Part-4.-Reading-from-the-GPS)
