@@ -30,4 +30,4 @@ You can test if your connection is working by pinging Google:
 
 Sometimes I get a permissions error - if you do too, just add **sudo** to the front. You should start seeing bytes come in - congratulations, you're internet ready!
 
-# Note: If you have issues with pinging, [Adafruit has good troubleshooting suggestions](https://learn.adafruit.com/fona-tethering-to-raspberry-pi-or-beaglebone-black/usage).
+> Note: If you have issues with pinging, [Adafruit has good troubleshooting suggestions](https://learn.adafruit.com/fona-tethering-to-raspberry-pi-or-beaglebone-black/usage).
