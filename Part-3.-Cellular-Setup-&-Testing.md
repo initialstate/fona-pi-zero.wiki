@@ -13,7 +13,9 @@ Open that file to view PPPD settings when "fona" is called.
 `nano fona`
 
 You should see this:
-`# Example PPPD configuration for FONA GPRS connection on Debian/Ubuntu.
+
+```python
+# Example PPPD configuration for FONA GPRS connection on Debian/Ubuntu.
 
 # MUST CHANGE: Change the -T parameter value **** to your network's APN value.
 # For example if your APN is 'internet' (without quotes), the line would look like:
@@ -48,7 +50,8 @@ noauth
 nocrtscts
 
 # No modem control lines with FONA.
-local`
+local
+```
 
 You'll notice two sections at the top that say "MUST CHANGE" - you guessed it, we're going to edit these. The first part is asking for the APN associated with your SIM card. Since I was using a Particle SIM card, I replaced "****" with "spark.telefonica.com". For the second section, just uncomment the line that says "#/dev/ttyAMA0" by removing the "#". Save and exit with Ctrl-X.
 
