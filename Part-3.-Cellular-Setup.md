@@ -57,5 +57,7 @@ You'll notice two sections at the top that say "MUST CHANGE" - you guessed it, w
 
 If your SIM card has a pin or you want to read more about customizing the GPRS connection, [go here](https://learn.adafruit.com/fona-tethering-to-raspberry-pi-or-beaglebone-black/setup).
 
+Be sure to exit the root shell with **exit**.
 
+[<< Part 3: Using the Cellular Connection](Part-3.-Using-the-Cellular-Connection) - [Part 3: Cellular Testing >>](Part-3.-Cellular-Testing)
 
