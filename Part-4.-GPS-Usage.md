@@ -12,8 +12,8 @@ Make sure it's working by typing **AT** and waiting for the "OK" response. Like 
 
 Now enter **AT+CGNSPWR?**. This asks if the GPS is on. It should return a 0 because it's off. To turn it on, enter **AT+CGNSPWR=1**. You should see an "OK" response.
 
-With the GPS on, we can try to fetch some info. GPS takes forever to find satellites (and actually forever if you're indoors), so we probably don't have a fix yet, but we can still see some info. Enter **AT+CGNSINF**. You should see **+CGNSINF** followed by a long line of comma-separated numbers. These correspond to, in order, <GNSS run status>,<Fix status>,<UTC date & Time>,<Latitude>,<Longitude>, <MSL Altitude>,<Speed Over Ground>,<Course Over Ground>,<Fix Mode>,<Reserved1>,<HDOP>,<PDOP>,<VDOP>,<Reserved2>,<GNSS Satellites in View>,<GNSS Satellites Used>,<GLONASS Satellites
-Used>,<Reserved3>,<C/N0 max>,<HPA>,<VPA>.
+With the GPS on, we can try to fetch some info. GPS takes forever to find satellites (and actually forever if you're indoors), so we probably don't have a fix yet, but we can still see some info. Enter **AT+CGNSINF**. You should see **+CGNSINF** followed by a long line of comma-separated numbers. These correspond to, in order, \<GNSS run status\>,\<Fix status\>,\<UTC date & Time\>,\<Latitude\>,\<Longitude\>, \<MSL Altitude\>,\<Speed Over Ground\>,\<Course Over Ground\>,\<Fix Mode\>,\<Reserved1\>,\<HDOP\>,\<PDOP\>,\<VDOP\>,\<Reserved2\>,\<GNSS Satellites in View\>,\<GNSS Satellites Used\>,\<GLONASS Satellites
+Used\>,\<Reserved3\>,\<C/N0 max\>,\<HPA\>,\<VPA\>.
 
 The important number to pay attention to is the second one. This indicates if you have a GPS fix (1) or not (0).
 
