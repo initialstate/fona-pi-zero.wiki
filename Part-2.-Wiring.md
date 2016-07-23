@@ -1,4 +1,4 @@
-[CIRCUIT DIAGRAM]
+<img src="https://cloud.githubusercontent.com/assets/10930201/17076248/bc725a9a-5062-11e6-9665-400ea07ede09.png" width="400">
 
 Make sure that everything is powered down and unplugged before you start connecting anything!
 
