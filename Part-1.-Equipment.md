@@ -12,8 +12,12 @@ For the final product, you need:
 * **SIM Card (2G)** - we suggest using one from [Particle](https://store.particle.io/collections/electron) or [Ting](https://www.adafruit.com/product/2505)
 * **Portable Battery Charger** (https://www.amazon.com/Innogie-PPM900-6600mah-Smartphones-Tablets/dp/B00WU4NQT6/)
 * **Female-Female Tie Lines** (https://www.adafruit.com/products/266)
+
 > Note: I soldered a header on my Pi Zero, so a Female-Female tie line was perfect. If you don't want to, you'll need a Male-Female tie line.
+
 * **Micro USB to USB cable** (https://www.amazon.com/Micro-USB-to-Cable/dp/B004GETLY2)
+
+**_Something to consider_** - I scavenged the Lipoly battery, GSM antenna, and, most importantly, SIM card from a [Particle Electron kit](https://store.particle.io/?utm_source=homesite&utm_medium=Nav&utm_campaign=TopMenu#electron-3g-americas). I am a huge fan of Particle's data plan for small IoT devices and highly recommend getting a hold of one of their SIM cards.
 
 For transferring code and debugging on the Pi Zero, you may also need:
 * Bluetooth Keyboard/Mouse
