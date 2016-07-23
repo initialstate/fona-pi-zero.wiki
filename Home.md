@@ -16,4 +16,4 @@ Approximate impressiveness: Immeasurable
 - learn how to access the Fona's built-in GPS 
 - setup the Pi Zero to collect GPS info and then stream it over a cellular connection
 
-[Getting Started >>](Getting-Started)
+[Part 1: Equipment >>](Part-1.-Equipment)
