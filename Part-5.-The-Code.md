@@ -1,6 +1,6 @@
 Now we're to the fun part. You can either copy the [fonagps.py](https://github.com/InitialState/fona-pi-zero/blob/master/fonagps.py) script over to your Pi manually, or you can clone it directly, but you'll want to plug in a WiFi dongle for either option.
 
-Let's give the script a brief lookover.
+Let's give the script a brief look over.
 
 Lines 7-10 set your bucket name, bucket key, access key, and how long you wait between GPS readings. Remember, your Initial State access key can be found on your [account page](https://app.initialstate.com/#/account). The bucket key is the truly unique identifier for your bucket, so remember what it is in case your bucket fails to be created later.
 
@@ -101,3 +101,51 @@ def getCoord():
 			print lon
 			return (lat,lon)
 ```
+
+Here we open the cellular connection and create a bucket in Initial State to hold our data. The 10 second sleep is so that there is enough time to send the request before we cut the connection.
+
+```python
+# Start the program by opening the cellular connection and creating a bucket for our data
+if openPPPD():
+	# Initialize the Initial State streamer
+	streamer = Streamer(bucket_name=BUCKET_NAME, bucket_key=BUCKET_KEY, access_key=ACCESS_KEY, buffer_size=20)
+	# Wait long enough for the request to complete
+	sleep(10)
+```
+
+Finally, we close the connection, take GPS readings, open the connection, and then stream them.
+
+```python
+	while True:
+		# Close the cellular connection
+		if closePPPD():
+			print "closing connection"
+			sleep(1)
+		# The range is how many data points we'll collect before streaming
+		for i in range(10):
+			# Make sure there's a GPS fix
+			if checkForFix():
+				# Get lat and long
+				if getCoord():
+					latitude, longitude = getCoord()
+					coord = str(latitude) + "," + str(longitude)
+					print coord
+					# Buffer the coordinates to be streamed
+					streamer.log("Coordinates",coord)
+					sleep(SECONDS_BETWEEN_READS)
+			# Turn the cellular connection on every 10 reads
+			if i == 9:
+				print "opening connection"
+
+				if openPPPD():
+					print "streaming"
+					# Flush the streaming queue and send the data
+					streamer.flush()
+					print "streaming complete"
+```
+
+Even though we have a **streamer.log** statement before the internet connection is open, the Initial State python streaming module will buffer it (set in line 91) until the number of data points reaches the buffer number (in this case 20) _or_ we flush it with **streamer.flush()**.
+
+Now just save and run the code!
+
+> Note: If you want to test this and know that you won't get a GPS fix, you can change line 59 from **if "+CGNSINF: 1,1," in response:** to **if "+CGNSINF: 1,0," in response:** and swap line 64 from **if "+CGNSINF: 1,0," in response:** to **if "+CGNSINF: 1,1," in response:**. This will make it run without a fix. But you also need to actually stream data for it to show up in Initial State (and lat/long will be blank with no fix), so change the indices on lines 81 and 83 to **[
