@@ -148,4 +148,6 @@ Even though we have a **streamer.log** statement before the internet connection 
 
 Now just save and run the code!
 
-> Note: If you want to test this and know that you won't get a GPS fix, you can change line 59 from **if "+CGNSINF: 1,1," in response:** to **if "+CGNSINF: 1,0," in response:** and swap line 64 from **if "+CGNSINF: 1,0," in response:** to **if "+CGNSINF: 1,1," in response:**. This will make it run without a fix. But you also need to actually stream data for it to show up in Initial State (and lat/long will be blank with no fix), so change the indices on lines 81 and 83 to **[
+> Note: If you want to test this and know that you won't get a GPS fix, you can change line 59 from **if "+CGNSINF: 1,1," in response:** to **if "+CGNSINF: 1,0," in response:** and swap line 64 from **if "+CGNSINF: 1,0," in response:** to **if "+CGNSINF: 1,1," in response:**. This will make it run without a fix. But you also need to actually stream data for it to show up in Initial State (and lat/long will be blank with no fix), so change the indices on lines 81 and 83 to **[1]** and **[2]** to fetch (irrelevant) numbers and stream them.
+
+[<< Part 5: Initial State](Part-5.-Initial-State) - [Part 5: Your Personal Dashboard >>](Part-5.-Your-Personal-Dashboard)
