@@ -19,6 +19,8 @@ For the final product, you need:
 
 **_Something to consider_** - I scavenged the Lipoly battery, GSM antenna, and, most importantly, SIM card from a [Particle Electron kit](https://store.particle.io/?utm_source=homesite&utm_medium=Nav&utm_campaign=TopMenu#electron-3g-americas). I am a huge fan of Particle's data plan for small IoT devices and highly recommend getting a hold of one of their SIM cards.
 
+<p align="center"><img src="https://cloud.githubusercontent.com/assets/10930201/17076749/0e5a72dc-506f-11e6-962f-97d1c664c99b.jpg" width="300"></p>
+
 For transferring code and debugging on the Pi Zero, you may also need:
 * Bluetooth Keyboard/Mouse
 * Screen or Display
