@@ -3,7 +3,7 @@
 
 #Introduction
 
-
+<img src="https://cloud.githubusercontent.com/assets/10930201/17076350/319370a0-5065-11e6-9124-49a853b3ece5.png" width="100%">
 ```
 Project level: Advanced Beginner
 Approximate time to complete: 40 minutes
