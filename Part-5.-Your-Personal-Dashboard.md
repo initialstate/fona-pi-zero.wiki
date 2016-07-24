@@ -6,4 +6,6 @@ Above you'll see my lovely route as I tried to hit as many Pokestops as possible
 
 If you want to see how I tried to make my setup as compact as possible for portability, read on!
 
+![Map](http://initialstate.uservoice.com/assets/99528303/TilesMapMulitple.gif)
+
 [<< Part 5: The Code](Part-5.-The-Code) - [Part 6: Putting it all Together >>](Part-6.-Putting-it-all-Together)
