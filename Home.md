@@ -9,6 +9,8 @@ What if your Raspberry Pi Zero could access internet services from anywhere? Wha
 
 Well, you'd have a pretty sweet start to any IoT project you can think of. And this tutorial's gonna help you do it.
 
+![Map](http://initialstate.uservoice.com/assets/99528303/TilesMapMulitple.gif)
+
 ```
 Project level: Advanced Beginner
 Approximate time to complete: 40 minutes
