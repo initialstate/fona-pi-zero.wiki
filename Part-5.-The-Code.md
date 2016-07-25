@@ -102,7 +102,7 @@ def getCoord():
 			return (lat,lon)
 ```
 
-Here we open the cellular connection and create a bucket in Initial State to hold our data. The 10 second sleep is so that there is enough time to send the request before we cut the connection.
+Here we open the cellular connection and create a bucket in Initial State to hold our data. The 10 second sleep is so that there is enough time to send the request before we cut the connection. The buffer_size setting when we initialize the streamer is how many data points the streamer will collect before actually sending them to Initial State. We manually control this later in the code, but this is a bit of a safety net to keep the streamer from trying to send data before we want it to (so the buffer_size is set to 20 even though we're sending every 10 data points).
 
 ```python
 # Start the program by opening the cellular connection and creating a bucket for our data
@@ -144,9 +144,13 @@ Finally, we close the connection, take GPS readings, open the connection, and th
 					print "streaming complete"
 ```
 
-Even though we have a **streamer.log** statement before the internet connection is open, the Initial State python streaming module will buffer it (set in line 91) until the number of data points reaches the buffer number (in this case 20) _or_ we flush it with **streamer.flush()**.
+Even though we have a **streamer.log** statement before the internet connection is open, the Initial State python streaming module is storing data locally before uploading it in a batch of 10. The data is being stored on line 110 where the "streamer.log()" statement is and officially uploaded on line 119 when the streamer is flushed with **streamer.flush()**.
 
-Now just save and run the code!
+The batch number can changed by changing the range on line 101 and editing line 113 to be 1 less than the range (be sure to update the buffer_size on line 91 if batching more than 20 data points).
+
+You could easily accomplish this a different way by using an array to store the data instead and then uploading that - just put the new code where the streamer statements are.
+
+Now save and run the code!
 
 > Note: If you want to test this and know that you won't get a GPS fix, you can change line 59 from **if "+CGNSINF: 1,1," in response:** to **if "+CGNSINF: 1,0," in response:** and swap line 64 from **if "+CGNSINF: 1,0," in response:** to **if "+CGNSINF: 1,1," in response:**. This will make it run without a fix. But you also need to actually stream data for it to show up in Initial State (and lat/long will be blank with no fix), so change the indices on lines 81 and 83 to **[1]** and **[2]** to fetch (irrelevant) numbers and stream them.
 
