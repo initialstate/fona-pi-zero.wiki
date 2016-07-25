@@ -16,4 +16,4 @@ Now I didn't stick my setup in anything amazing right off the bat (though I plan
 
 ![img_1170](https://cloud.githubusercontent.com/assets/10930201/17076722/6724f8d4-506e-11e6-8c6f-8a5ff6992ca7.JPG)
 
-[<< Part 5: Your Personal Dashboard](Part-5.-Your-Personal-Dashboard)
+[<< Part 5: Run the Script from Boot](Part-5.-Run-the-Script-from-Boot)
