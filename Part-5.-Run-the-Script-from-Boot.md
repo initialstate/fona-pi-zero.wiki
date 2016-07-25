@@ -10,4 +10,4 @@ Pick your favorite text editor (I like nano) and at the bottom of the file (unde
 
 Save the file and reboot your Pi for it to take effect!
 
-[<< Part 5: Your Personal Dashboard](Part-5.-Your-Personal-Dashboard) - [Part 6]: Putting it all Together >>](Part-6.-Putting-it-all-Together)
+[<< Part 5: Your Personal Dashboard](Part-5.-Your-Personal-Dashboard) - [Part 6: Putting it all Together >>](Part-6.-Putting-it-all-Together)
