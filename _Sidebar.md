@@ -14,4 +14,5 @@
     - [Initial State](Part-5.-Initial-State)
     - [The Code](Part-5.-The-Code)
     - [Your Personal Dashboard](Part-5.-Your-Personal-Dashboard)
+    - [Run the Script from Boot](Part-5.-Run-the-Script-from-Boot)
 - [**Part 6**: Putting it all Together](Part-6.-Putting-it-all-Together)
