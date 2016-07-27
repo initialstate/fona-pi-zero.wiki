@@ -2,7 +2,7 @@
 
 **Not-so-cool fact:** The Pi can only make one serial connection.
 
-Which leads us to an interesting conundrum - how can you collect GPS data from the Fona and still use the cellular connection to stream that data? 
+Which leads us to an interesting conundrum - how can you collect GPS data from the Fona and still use the cellular connection (handled by PPPD) to stream that data? 
 
 You could handle all the cellular AT commands yourself, but they are way complicated and way better handled by PPPD.
 
