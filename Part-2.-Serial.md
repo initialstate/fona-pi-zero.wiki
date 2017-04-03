@@ -16,7 +16,7 @@ Now we're going to try out our newly installed screen:
 
 `sudo screen /dev/ttyAMA0 115200`
 
->Note: If using a Pi Zero W, use the command ```sudo screen /dev/serial0 115200``` instead.
+>Note: If using a Pi Zero W, use the command ```sudo screen /dev/serial0 115200``` instead. This is because the BLE is running on ttyAMA0. Tip credit: Brandon Wright
 
 Don't freak out - you should see a completely blank window with a cursor at the top. Type in the letters "AT", capitalized and everything, and hit enter. You should see an "OK" appear - that's the Fona talking back to you! You've verified that the serial connection is working and can exit with **Ctrl-A** and typing **:quit**.
 
