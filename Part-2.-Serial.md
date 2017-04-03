@@ -16,6 +16,8 @@ Now we're going to try out our newly installed screen:
 
 `sudo screen /dev/ttyAMA0 115200`
 
+>Note: If using a Pi Zero W, use the command ```sudo screen /dev/serial0 115200``` instead.
+
 Don't freak out - you should see a completely blank window with a cursor at the top. Type in the letters "AT", capitalized and everything, and hit enter. You should see an "OK" appear - that's the Fona talking back to you! You've verified that the serial connection is working and can exit with **Ctrl-A** and typing **:quit**.
 
 If this doesn't work for you, make sure that you rebooted the Pi after changing the /boot/cmdline.txt file and check to see if the red LED on the Fona is blinking rapidly. If the red LED is blinking quickly, there might be a wiring issue, so go back and double check.
