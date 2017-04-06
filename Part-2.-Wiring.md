@@ -11,8 +11,8 @@ As I mentioned earlier, my Pi Zero has a pin header soldered to it, and the Fona
 * Connect the Fona's Vio to the Zero's 3.3V power (Row 1, Pin 1)
 * Connect the Fona's TX to the Zero's RX (Row 2, Pin 5)
 * Connect the Fona's RX to the Zero's TX (Row 2, Pin 4)
-
-You'll also want to the connect the cellular antenna now - it is labeled "GSM ANT" on the Fona.
+* Connect the cellular antenna now - it is labeled "GSM ANT" on the Fona
+* Connect the Fona and Pi with the micro-USB to USB cable
 
 Power on the Pi and the Fona should light up, too, with a solid blue LED and slow blinking red LED.
 
