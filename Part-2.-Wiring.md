@@ -13,7 +13,7 @@ As I mentioned earlier, my Pi Zero has a pin header soldered to it, and the Fona
 * Connect the Fona's RX to the Zero's TX (Row 2, Pin 4)
 * Connect the cellular antenna now - it is labeled "GSM ANT" on the Fona
 * Connect the Fona and Pi with the micro-USB to USB cable
-* Connect the LiPo battery to the Fona
+* Connect the Lipoly battery to the Fona
 
 Power on the Pi and the Fona should light up, too, with a solid blue LED and slow blinking red LED.
 
