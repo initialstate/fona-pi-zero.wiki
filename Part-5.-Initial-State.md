@@ -1,4 +1,4 @@
-[![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/Install the ISStreamer.png)](https://youtu.be/7tCEkx1xaP8)
+[![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/Install%20the%20ISStreamer.png)](https://youtu.be/7tCEkx1xaP8)
 
 We want to stream all of our GPS data to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device. We can also test our new cellular connection's ability to stream data.
 
