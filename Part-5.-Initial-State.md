@@ -2,10 +2,10 @@
 
 We want to stream all of our GPS data to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device. We can also test our new cellular connection's ability to stream data.
 
-###Step 1: Register for Initial State Account
+### Step 1: Register for Initial State Account
 Go to [https://app.initialstate.com/#/register/](https://app.initialstate.com/#/register/) and create a new account.
 
-###Step 2: Install the ISStreamer
+### Step 2: Install the ISStreamer
 Install the Initial State Python module onto your Raspberry Pi (you'll want a WiFi dongle plugged in for this step):
 
 At a command prompt (don’t forget to SSH into your Pi first), run the following command:
@@ -17,7 +17,7 @@ $ \curl -sSL https://get.initialstate.com/python -o - | sudo bash
 
 > **Security Note**: The above command has some important anatomy that the user should be aware of. 1) There is a preceding `\` before `curl`. This is important to ensure no alias of `curl` gets run if one was created. This helps mitigate risk of the command doing more than intended. 2) The command is a piped command, so when running, you are piping the output of a script that is being retrieved from `https://get.initialstate.com/python` into the command `sudo bash`. This is done to simplify installation, however, it should be noted that `https` is important here for helping ensure no man-in-the-middle manipulation of the install script, especially since the script is being run with elevated privileges. This is a common way to simplify install and setup, but if you are a little more wary there are some slightly less convenient alternatives: you can break the command out into two steps and investigate the bash script being downloaded from the curl command yourself to insure it's fidelity OR you can [follow the pip instructions](https://github.com/InitialState/python_appender#using-package-management), you just wont get an automatically generated example script.
 
-###Step 3: Make some Automagic
+### Step 3: Make some Automagic
 
 After Step 2 you will see something similar to the following output to the screen:
 
@@ -50,7 +50,7 @@ You can either type a custom local path or hit enter to accept the default.
 
 You will be prompted for your username and password that you just created when you registered your Initial State account. Enter both and the installation will complete.
 
-###Step 4: Access Keys
+### Step 4: Access Keys
 Let’s take a look at the example script that was created.
 
 
@@ -76,7 +76,7 @@ Wait for the red LED to start blinking quickly, then run the following:
 $ python is_example.py
 ```
 
-###Step 6: Profit
+### Step 6: Profit
 Go back to your Initial State account in your web browser. A new data bucket called “Python Stream Example” should have shown up on the left in your log shelf (you may have to refresh the page). Click on this bucket and then click on the Waves icon to view the test data.
 
 ![Example Stream Screenshot](https://github.com/InitialState/beerfridge/wiki/img/example-stream.png)
